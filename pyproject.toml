@@ -1,6 +1,6 @@
 [project]
 name = "mcp-shopline"
-version = "0.3.0"
+version = "0.3.1"
 description = "MCP server wrapping the Shopline Open API into 143 AI Agent-callable tools for e-commerce data analysis"
 readme = "README.md"
 license = "MIT"
@@ -23,7 +23,7 @@ classifiers = [
 ]
 dependencies = [
     "requests",
-    "mcp",
+    "mcp<2",
 ]
 
 [project.urls]
