@@ -117,7 +117,7 @@ claude mcp add --transport stdio shopline -e SHOPLINE_API_TOKEN=your_token_here 
 
 ---
 
-## 工具清單（143 個）
+## 工具（143）
 
 ### 讀取工具（75 個）
 
